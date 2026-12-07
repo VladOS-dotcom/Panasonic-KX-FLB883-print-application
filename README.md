@@ -8,8 +8,8 @@ Panasonic Print is a small desktop app for printing PDF and JPG/JPEG files on th
 
 | Platform | File | How to launch |
 | --- | --- | --- |
-| macOS 13 Ventura or later, Intel and Apple Silicon | `PanasonicPrint-macOS.zip` | Connect the printer over USB, extract the archive, and open `PanasonicPrint.app`. |
-| Windows 10/11 x64 | `PanasonicPrint-Windows-x64.exe` | Open the EXE. Printing requires a working printer queue in Windows. |
+| macOS 13 Ventura or later, Intel and Apple Silicon | `PanasonicPrint-v2.1.app.zip` | Connect the printer over USB, extract the archive, and open `PanasonicPrint.app`. |
+| Windows 10/11 x64 | `PanasonicPrint-v2.1.exe` | Open the EXE. Printing requires a working printer queue in Windows. |
 
 ## Print a document
 
