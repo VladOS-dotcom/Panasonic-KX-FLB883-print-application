@@ -18,6 +18,8 @@ Panasonic Print is a small desktop app for printing PDF and JPG/JPEG files on th
 3. Click **Print**. On Windows, select your printer if the system print dialog opens.
 4. Wait for the confirmation that the job was sent. Check the printed page to confirm that printing finished.
 
+![Uploading panasonic-print-demo-en.gif…]()
+
 The demo illustrates the workflow in English. The current app builds display their controls in Russian.
 
 ## How printing works
